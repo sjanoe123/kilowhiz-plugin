@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "kilowhiz": {
+      "type": "http",
+      "url": "https://kilowhiz.com/mcp",
+      "oauth": {
+        "clientId": "3989ff19-62ec-43da-914e-838ee9f3473b",
+        "callbackPort": 47823
+      }
+    }
+  }
+}

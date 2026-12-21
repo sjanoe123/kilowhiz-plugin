@@ -1,0 +1,18 @@
+{
+  "name": "kilowhiz",
+  "owner": {
+    "name": "Kilowhiz",
+    "url": "https://kilowhiz.com"
+  },
+  "metadata": {
+    "description": "Kilowhiz for Claude: the Texas electricity plan that costs your home the least."
+  },
+  "plugins": [
+    {
+      "name": "kilowhiz",
+      "source": "./",
+      "description": "Find the Texas electricity plan that costs your home the least, priced on your own meter readings.",
+      "homepage": "https://kilowhiz.com/claude"
+    }
+  ]
+}
