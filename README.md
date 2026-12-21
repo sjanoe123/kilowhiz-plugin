@@ -29,6 +29,8 @@ On claude.ai or in the Claude apps, add the connector at `https://kilowhiz.com/m
 
 ## Help and privacy
 
+A bill or an EFL you add goes from Claude straight to Kilowhiz's own file storage, hosted on Supabase, through a one-time address the connector gives for that one file. Nothing else leaves Claude except through the connector.
+
 Help: https://kilowhiz.com/claude. Privacy policy: https://kilowhiz.com/privacy. Terms: https://kilowhiz.com/terms.
 
 ## License
