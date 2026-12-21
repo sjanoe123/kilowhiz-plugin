@@ -10,6 +10,9 @@
   },
   "homepage": "https://kilowhiz.com/claude",
   "privacyPolicyUrl": "https://kilowhiz.com/privacy",
+  "termsOfServiceUrl": "https://kilowhiz.com/terms",
+  "supportUrl": "https://kilowhiz.com/claude",
+  "documentationUrl": "https://kilowhiz.com/claude",
   "repository": "https://github.com/sjanoe123/kilowhiz-plugin",
   "license": "MIT",
   "keywords": ["electricity", "texas", "energy", "utilities", "bills"]
