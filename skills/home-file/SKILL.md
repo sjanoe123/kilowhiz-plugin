@@ -17,7 +17,7 @@ Ask for the address as they say it; they need no ZIP. `find_home` lists the home
 
 - Open the file card (`show_card` with card `file`). They add their newest bill there: the PDF from the provider's website or app, or a photo of every page.
 - If they ask you to find it, look first where they have given you access (their connected mail, file storage or computer) for the provider's newest statement, and say what you searched and found. Add a statement you found with `add_document`.
-- If that finds nothing, they sign in to their provider's website or app themselves and download the newest statement. Never ask for or type a password.
+- If that finds nothing, they sign in to their provider's website or app themselves and save the newest statement as a PDF. Never ask for or type a password.
 - The charges are often on the page after the summary, and a bill missing that page is read only in part, so every page goes in.
 
 ## The meter readings

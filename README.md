@@ -10,16 +10,9 @@ Kilowhiz finds the Texas electricity plan that costs your home the least, priced
 
 You sign in on kilowhiz.com when you connect. Only you tap Smart Meter Texas's Confirm, and only you send a provider's sign-up form.
 
-## Install
+## Getting it
 
-In Claude Code:
-
-```
-/plugin marketplace add sjanoe123/kilowhiz-plugin
-/plugin install kilowhiz@kilowhiz
-```
-
-On claude.ai or in the Claude apps, add the connector at `https://kilowhiz.com/mcp` under Customize, then Connectors.
+In Claude Code, add Kilowhiz from the plugin directory. On claude.ai or in the Claude apps, add the Kilowhiz connector under Customize, then Connectors; if Claude asks for its address, it is https://kilowhiz.com/mcp.
 
 ## Skills
 

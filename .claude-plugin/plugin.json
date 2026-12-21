@@ -3,7 +3,6 @@
   "description": "Find the Texas electricity plan that costs your home the least, priced on your own meter readings, with Kilowhiz's connector and three skills.",
   "version": "1.0.0",
   "icon": "./.claude-plugin/icon.png",
-  "mcpServers": "./.mcp.json",
   "author": {
     "name": "Kilowhiz",
     "url": "https://kilowhiz.com"
